@@ -1,9 +1,18 @@
 
-<!DOCTYPE html>
+
 <html lang="no">
 <head>
     <meta charset="UTF-8">
     <title>Min nettside</title>
+
+    <style>
+        p {
+            color: red;
+        }
+    </style>
+
+
+    
 </head>
 <body>
 
